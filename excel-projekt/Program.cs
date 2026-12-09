@@ -2,6 +2,13 @@
 
 using var workbook = new XLWorkbook();
 
+namespace Bemenet
+{
+    class Beolvas
+    {
+
+    }
+}
 
 string tanarnev;
 // új munkalap
